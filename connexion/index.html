@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Se connecter · Tënë</title>
+<style>body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f4f4f6;color:#1d1d1f}
+.b{max-width:380px;margin:9vh auto;background:#fff;border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.08);padding:30px 28px}
+h1{margin:0 0 4px;font-size:30px;color:#d65a00;letter-spacing:-.5px}p.s{margin:0 0 20px;color:#666}
+input{display:block;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 12px;border:1px solid #ccc;border-radius:8px;font:inherit}
+button{width:100%;padding:12px;border:0;border-radius:24px;background:#d65a00;color:#fff;font:600 17px system-ui;cursor:pointer}
+.e{color:#b3261e;font-size:14px;display:none;margin:-4px 0 10px}.moi{display:flex;gap:12px;align-items:center;background:#f4f4f6;border-radius:10px;padding:12px;margin:0 0 16px}
+.moi i{width:46px;height:46px;border-radius:50%;background:#7a7a80;color:#fff;font:700 20px system-ui;display:flex;align-items:center;justify-content:center;font-style:normal;flex:none}
+small{color:#666}a{color:#d65a00}.r{text-align:center;margin-top:18px;font-size:14px}label{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:0 0 14px;color:#333}label input{width:auto;margin:3px 0 0}</style><style id="mob">@media(max-width:640px){table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}img,video,iframe{max-width:100%;height:auto}pre{white-space:pre-wrap;word-break:break-word}nav{flex-wrap:wrap;row-gap:6px}h1,h2,h3,p,li,td,th,a,b,span,small{overflow-wrap:anywhere}body{overflow-x:hidden}}.cadre>*{min-width:0}.txt{overflow-wrap:anywhere}@media(max-width:640px){.centre{border:0}.onglets span{flex:1}}</style></head>
+<body><div class="b"><h1>Tënë</h1>
+<div id="f1"><p class="s">Connectez-vous à votre compte.</p><form id="f" onsubmit="return false" autocomplete="off">
+<input id="m" type="email" placeholder="Adresse e-mail" spellcheck="false"><input id="p" type="password" placeholder="Mot de passe">
+<div class="e" id="e">Adresse e-mail ou mot de passe incorrect.</div><button id="ok">Se connecter</button></form>
+<p class="r"><a href="/">Retour à l’accueil</a> · Mot de passe oublié ?</p></div>
+<div id="f2" style="display:none"><div class="moi"><i>B</i><div><b>Bienvenu T.</b><br><small>@bienvenu_t236</small><br><small>Membre depuis mars 2027</small></div></div>
+<p style="margin:0 0 14px;font-size:15px">Bangui. Foot, musique, actu du pays.</p>
+<button onclick="location.href='/'">Continuer vers Tënë</button><p class="r"><a href="#" id="out">Se déconnecter</a></p></div></div>
+<script>(function(){var K='tene_co',E='d306dc6c9fd8d0cb7f803a8e297283b93e8a2b9998dbd19c8a473281d9b57470';function etat(){var co=false;try{co=localStorage.getItem(K)==='1'}catch(x){}
+document.getElementById('f1').style.display=co?'none':'';document.getElementById('f2').style.display=co?'':'none';
+var pv=document.getElementById('priv');if(pv){try{pv.checked=localStorage.getItem('kua_prive')==='1'}catch(x){}pv.onchange=function(){try{localStorage.setItem('kua_prive',pv.checked?'1':'0')}catch(x){}}}}
+async function h(s){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')}
+document.getElementById('ok').onclick=async function(){var m=document.getElementById('m').value.trim().toLowerCase(),p=document.getElementById('p').value;
+if(await h(m+'|'+p)===E){try{localStorage.setItem(K,'1')}catch(x){}etat()}else document.getElementById('e').style.display='block'};
+document.getElementById('out').onclick=function(e){e.preventDefault();try{localStorage.removeItem(K)}catch(x){}etat()};etat()})()</script><script id="ctrav">(function(){var C={"s": "tene", "n": "Bienvenu T.", "p": "@bienvenu_t236", "k": "#d65a00"},S=C.s,co=false;try{co=localStorage.getItem(S+'_co')==='1'}catch(x){}
+function q(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function chip(){var a=document.createElement('a');a.href='/connexion/';a.className='ctrav';a.innerHTML='<i>'+C.n[0]+'</i>'+C.n;return a}
+function lien(){var a=document.createElement('a');a.href='/connexion/';a.className='ctrav-l';a.textContent='Se connecter';return a}
+document.addEventListener('DOMContentLoaded',function(){
+ q('a').forEach(function(a){var t=(a.textContent||'').trim();if(/^(Se connecter|S’identifier|S'identifier|Connexion)$/.test(t))a.href='/connexion/';});
+ if(co)document.documentElement.classList.add('ctrav-co');
+ if(S==='tene'){q('p').forEach(function(p){if(/Vous n’êtes pas connecté/.test(p.textContent)){if(co){p.innerHTML='Connecté·e : <b>'+C.p+'</b> · <a href="/connexion/" style="color:'+C.k+'">compte</a>'}else{p.appendChild(document.createTextNode(' '));p.appendChild(lien())}}});
+  if(co)q('.detail.h').forEach(function(d){if(/Connectez-vous/.test(d.textContent))d.remove()})}
+ if(S==='le'&&co){q('.gate,.wall').forEach(function(g){g.remove()});q('.side .me b').forEach(function(b){b.textContent=C.p});q('.side .me small').forEach(function(s){s.textContent=C.n});
+  q('.side .me a').forEach(function(a){if(/Se connecter/.test(a.textContent)){a.textContent='Compte';a.href='/connexion/'}})}
+ if(S==='kua'&&co){q('a.btn').forEach(function(a){var t=a.textContent.trim();if(t==='S’inscrire')a.remove();else if(t==='S’identifier'){a.replaceWith(chip())}});
+  var prive=false;try{prive=localStorage.getItem('kua_prive')==='1'}catch(x){}
+  var h1=document.querySelector('.c h1,h1');if(/\/(in|profil|p)\/[^/]+\/?$/.test(location.pathname)&&h1&&!prive){var d=document.createElement('div');d.className='ctrav-t';
+   d.innerHTML='<b>Visite enregistrée.</b> '+h1.textContent.trim()+' verra « '+C.n+' · '+C.p+' » dans « Qui a consulté votre profil ». <a href="/connexion/">Passer en mode privé</a>';document.body.appendChild(d);setTimeout(function(){d.style.opacity='0'},9000)}}
+ if(S==='foulee'){var hd=document.querySelector('.hd');if(hd)hd.appendChild(co?chip():lien());
+  if(co)q('.priv').forEach(function(p){if(/Ce profil est privé/.test(p.textContent)){var b=document.createElement('button');b.className='ctrav-b';b.textContent='Demander à suivre';
+   b.onclick=function(){var m=document.createElement('p');m.className='ctrav-m';m.innerHTML='<b>Demande non envoyée.</b> Demander à suivre ce coureur depuis un compte de travail, c’est entrer en contact sous une fausse identité : la personne vous accepterait sans savoir qui vous êtes. Ce n’est plus de l’observation. Parlez-en à votre rédaction avant toute démarche de ce type.';b.replaceWith(m)};p.after(b)}})}
+});})();</script><style id="ctravs">.ctrav{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:inherit;text-decoration:none;margin-left:auto}.ctrav i{width:30px;height:30px;border-radius:50%;background:#7a7a80;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:700}
+.ctrav-l{font-weight:600;color:#d65a00;margin-left:auto;text-decoration:none}.ctrav-t{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);max-width:560px;background:#1d1d1f;color:#fff;border-radius:10px;padding:12px 16px;font:14px/1.45 system-ui;z-index:99;transition:opacity .6s;box-shadow:0 6px 24px rgba(0,0,0,.25)}.ctrav-t a{color:#9be3d2}
+.ctrav-b{margin:8px 0;padding:8px 18px;border-radius:20px;border:1px solid #d65a00;background:#fff;color:#d65a00;font-weight:600;cursor:pointer}.ctrav-co .bandeau{display:none}.priv,.ctrav-m{color:#5a2410!important;text-shadow:none!important}.ctrav-m{background:#fff4ec;border:1px solid #ffc9ad;border-radius:8px;padding:10px 12px;font-size:14px}</style></body></html>
